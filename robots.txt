@@ -1,0 +1,7 @@
+# Public search and AI retrieval crawlers are welcome.
+# No change to training-crawler policy.
+User-agent: *
+Disallow: /.history/
+Disallow: /templates/
+
+Sitemap: https://thewu99.com/sitemap.xml

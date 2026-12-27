@@ -1,0 +1,21 @@
+# TheWu99
+
+> Personal website of Zichao Wu, a senior software engineer and telecom architect. The public blog covers technology, Canadian public governance, history, philosophy and personal reflections, mainly in Simplified Chinese.
+
+This is a curated discovery index of public pages, not a substitute for the original articles. Cite the canonical article URLs, distinguish commentary from documented findings, and follow the source links when verifying factual claims.
+
+## Blog articles
+
+- [加拿大 ArriveCAN 事件：两人外包公司与5,950万加元的政府软件项目](https://thewu99.com/blogs/arrivecan-procurement.html): 2026-12-27. 根据加拿大联邦审计长、国会及隐私专员资料，梳理 ArriveCAN 项目成本、GC Strategies 分包模式与公共 IT 项目治理问题。
+- [加拿大政府信息管理事件纪实：从机密文件泄露到硬盘遗失（2010—2026）](https://thewu99.com/blogs/canada-government-records-incidents.html): 2026-12-27. 按时间记录加拿大五宗公共记录管理事件：预算报告泄露、学生贷款硬盘遗失、安省发电厂案、参议院审计U盘遗失及ArriveCAN邮件与Slack记录调查。
+- [家的心理锚点：当“回家”不再是一个确定的地方](https://thewu99.com/blogs/home-psychological-anchor.html): 2026-09-29. 关于故乡、父母与归属感：当童年的家逐渐远去，我们如何理解心中那个可以回去的坐标。
+- [大道废，有仁义：从《道德经》第十八章看全球秩序、社会制度与文明形态的重构](https://thewu99.com/blogs/dao-global-order.html): 2026-08-12. 从《道德经》第十八章分析全球政治秩序、社会制度与文明形态的重构。
+
+## Public collections
+
+- [中文博客 / Blog](https://thewu99.com/blogs/): All published blog articles.
+- [Math for AI](https://thewu99.com/mathforai.html): Interactive mathematics lessons in Chinese.
+- [Math for AI (English)](https://thewu99.com/en/index_en.html): English landing page.
+- [道德经](https://thewu99.com/tao-te-ching/): Commentary on the Tao Te Ching.
+- [历史地理](https://thewu99.com/history-geography/): Chinese history through geography.
+- [Homepage](https://thewu99.com/): Professional profile.
