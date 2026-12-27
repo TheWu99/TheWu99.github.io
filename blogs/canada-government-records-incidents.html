@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="按时间记录加拿大五宗公共记录管理事件：预算报告泄露、学生贷款硬盘遗失、安省发电厂案、参议院审计U盘遗失及ArriveCAN邮件与Slack记录调查。"><title>加拿大政府信息管理事件纪实：从机密文件泄露到硬盘遗失（2010—2026）｜TheWu99</title><link rel="stylesheet" href="styles.css"><style>
+.article h2,.article li[id]{scroll-margin-top:100px}.article a{overflow-wrap:anywhere}.table-scroll{overflow-x:auto;margin:1.6em 0;border:1px solid var(--line)}.table-scroll table{border-collapse:collapse;width:100%;min-width:340px;font-size:.92rem;line-height:1.65}.table-scroll th,.table-scroll td{text-align:left;padding:.7rem .65rem;border-bottom:1px solid var(--line);vertical-align:top}.table-scroll th{background:var(--accent-soft)}.table-scroll tr:last-child td{border-bottom:0}.table-scroll th:last-child,.table-scroll td:last-child{text-align:right}.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 32px}.fact{border:1px solid var(--line);padding:16px;background:var(--bg)}.fact b{display:block;font-family:system-ui,sans-serif;font-size:clamp(1.3rem,3vw,1.9rem);line-height:1.4;color:var(--accent);font-variant-numeric:tabular-nums}.fact span{display:block;color:var(--muted);font-size:.85rem}.ref{font-size:.76em;white-space:nowrap}.mobile-toc{display:none;margin-bottom:28px}.mobile-toc summary{cursor:pointer;color:var(--accent);font-weight:700}.mobile-toc a{display:block;padding:5px 0;font-size:.9rem}@media(max-width:850px){.mobile-toc{display:block}.fact{padding:12px}}@media(max-width:360px){.facts{grid-template-columns:1fr}}@media print{.site-header,.toc,.mobile-toc,.back{display:none}.article-shell{display:block;padding:0}.article{box-shadow:none;border:0;padding:0}}
+
+.table-scroll table{min-width:590px}.table-scroll th:last-child,.table-scroll td:last-child{text-align:left}
+</style></head><body><header class="site-header"><nav class="nav"><a class="brand" href="./">THEWU99 · 博客</a><div class="nav-links"><a href="../">主页</a><a href="./">全部文章</a></div></nav></header><main class="article-shell"><article class="article"><a class="back" href="./">← 返回博客</a><header class="article-header"><div class="eyebrow">加拿大 · 公共治理 · 信息安全</div><h1>加拿大政府信息管理事件纪实：从机密文件泄露到硬盘遗失（2010—2026）</h1><div class="article-meta"><time datetime="2026-12-27">2026年12月27日</time> · 约16分钟阅读</div></header><div class="facts" aria-label="主要内容"><div class="fact"><b>2010—2026</b><span>历史记录覆盖时期</span></div><div class="fact"><b>5宗</b><span>主要案例，按资料处理事件排序</span></div></div><details class="mobile-toc"><summary>文章目录</summary><a href="#section-1">一、2010—2013年：联邦议员助理泄露预算报告</a><a href="#section-2">二、2012—2019年：58.3万名学生贷款申请人资料硬盘遗失</a><a href="#section-3">三、2013—2019年：安省发电厂取消案与政府电脑记录销毁</a><a href="#section-4">四、2015—2017年：加拿大参议员开支审计的加密 U 盘遗失</a><a href="#section-5">五、2023—2026年：ArriveCAN 相关邮件丢失与 Slack 记录删除</a><a href="#section-6">六、五宗案件的最终处理对照</a><a href="#section-7">七、软件架构与公共信息管理的经验</a><a href="#section-8">八、参考资料</a></details><div id="content"><p>电子邮件、移动硬盘、U 盘和在线协作平台承载着越来越多的公共记录。对于政府与议会而言，信息管理不仅是 IT 运维问题，也是公民隐私、公共资金监督、议会特权与责任追究的问题。本文将五宗公开事件按相关文件处理事件最早发生或被发现的年份排列，记录经过、后续调查及处理结果。安省发电厂案的政策背景早于2013年的文件销毁事件；其排序以资料处理事件为准。</p>
+<blockquote>五宗事件不是同一种违法行为：有未经授权的文件披露、实体设备遗失、司法确认的故意销毁，以及未证实故意销毁的文件损坏和信息治理缺陷。不能因为重要记录找不到，就推定有人犯罪。</blockquote>
+<h2 id="section-1">一、2010—2013年：联邦议员助理泄露预算报告</h2>
+<p>2010年11月18日，保守党联邦众议员 Kelly Block 的行政助理 Russell Ullyatt 收到了众议院财政委员会（FINA）尚未公开的预算前咨询报告初稿。该报告只供委员会成员及授权工作人员使用，但他将副本通过电子邮件发送给五名外部人士，其中包括游说行业人员。<a class="ref" href="#source-1">[1]</a><a class="ref" href="#source-2">[2]</a></p>
+<p>这件事引起国会对保密程序及议员特权的关注。尚未向国会正式提交的报告，可能涉及财政政策讨论、委员会建议等内容。提前披露会让少数外部人士拥有不对称的信息优势，也会削弱委员会对其报告发布时间的控制。</p>
+<p>事件经过：</p>
+<ul>
+<li>2010年11月：Kelly Block 解雇 Ullyatt，并在众议院道歉。</li>
+<li>2010年11月底：众议院议长认为委员会工作受到妨碍，存在表面成立的议会特权问题，交由程序及众议院事务委员会（PROC）处理。</li>
+<li>2010年12月及2011年2月：Ullyatt 等人接受委员会质询。他承认未经授权发送文件并道歉，声称应由其本人承担责任。</li>
+<li>2012—2013年度：加拿大游说专员在年度报告回顾对此事所做的行政审查，包括收到文件的游说人士是否违反职业行为守则。<a class="ref" href="#source-3">[3]</a><a class="ref" href="#source-4">[4]</a></li>
+</ul>
+<p><strong>处理结果：</strong> 助理失去工作并公开道歉，议会展开质询。此次整理未找到足以证明他因此受到刑事定罪的可靠材料。此案是文件泄露，并非实体硬盘丢失；议会特权调查也不等同于刑事程序。</p>
+<h2 id="section-2">二、2012—2019年：58.3万名学生贷款申请人资料硬盘遗失</h2>
+<p>2012年11月5日，加拿大人力资源与技能发展部（HRSDC，后更名为就业与社会发展部 ESDC）的工作人员在取用移动硬盘时发现设备不见。调查确认这块政府拥有的移动硬盘曾保存学生贷款项目资料，包括约583,000名借款人及250名部门雇员的个人信息。<a class="ref" href="#source-5">[5]</a></p>
+<p>涉及信息包括社会保险号（SIN）、姓名、出生日期、家庭住址、电话号码及部分财务资料。设备未进行妥善加密或密码保护，且曾长时间置于未锁定的位置。部门也无法准确确定遗失时的全部文件内容。</p>
+<p>事件经过及调查：</p>
+<ul>
+<li>2012年12月17日：部门口头向隐私专员报告事件。</li>
+<li>2013年1月：正式通知隐私专员及公众，此后相关政府官员在国会接受质询，并道歉。</li>
+<li>2014年3月25日：加拿大隐私专员公布专项调查，确认物理安全、技术、管理和人员培训四类控制存在漏洞，并认定违反联邦《隐私法》有关规定。部门接受全部十项整改建议。<a class="ref" href="#source-5">[5]</a><a class="ref" href="#source-6">[6]</a></li>
+<li>2018年5月18日：联邦法院批准集体诉讼和解。</li>
+<li>2019年1月18日：和解索赔期限结束。<a class="ref" href="#source-7">[7]</a><a class="ref" href="#source-8">[8]</a></li>
+</ul>
+<p><strong>处理结果：</strong> 联邦政府支付1,750万加元和解款，并承诺对符合条件且未获补偿的实际损失另行赔偿，实际损失赔偿不设总额上限。受影响者可按条件申请60加元不便补偿，若批准的索赔超过可分配资金则可能按比例减少；这并不意味着每位受影响者都自动获得60元。政府落实了更严格的便携设备控制与隐私保护措施。硬盘遗失原因未能确定为人为失误或恶意行为，不能据此认定某人盗取了资料。</p>
+<p>同月还发生另一宗相关事件：ESDC 办公室遗失一个未加密的 U 盘，涉及5,045名加拿大退休金计划残障福利上诉人的个人信息。设备当时由一名司法部律师保管，之后没有找回。隐私专员另行调查并发现类似的制度执行问题。<a class="ref" href="#source-9">[9]</a></p>
+<h2 id="section-3">三、2013—2019年：安省发电厂取消案与政府电脑记录销毁</h2>
+<p>Ontario Gas Plants Scandal 与 Oakville、Mississauga 两座拟建天然气发电厂有关。安省自由党政府先后于2010年和2011年决定取消或迁移有关项目。2013年安省审计长估计两项目取消和迁移的净成本合计为9.5亿加元，其中 Oakville 为6.75亿，Mississauga 为2.75亿；Oakville 的费用还可能因未来燃气输送成本增加。项目成本是公共财务审计数字，并非文件销毁造成的直接损失。<a class="ref" href="#source-10">[10]</a></p>
+<p>随着议会和其他机构要求查阅相关记录，省长办公室的邮件与电脑资料处理受到调查。前省长 Dalton McGuinty 的幕僚长 David Livingston 被指安排删除政府电脑资料，案件最终进入刑事司法程序。另一名被告是前副幕僚长 Laura Miller。</p>
+<p>重要时间：</p>
+<ul>
+<li>2013年：相关政府记录处理引发调查，警方后来取得硬盘等证据。</li>
+<li>2014年：安省立法委员会继续就文件管理和项目支出举行听证会。</li>
+<li>2018年1月19日：安省法院认定 Livingston 企图破坏电脑数据，以及以实施数据破坏为目的非法使用电脑系统两项罪名成立；Miller 两项罪名均被判无罪。<a class="ref" href="#source-11">[11]</a></li>
+<li>2018年4月11日：Livingston 被判4个月监禁，随后12个月 probation（社区监管期）及100小时社区服务。</li>
+<li>2018年下半年：Livingston 放弃对判决及量刑的上诉；2019年1月媒体报道这一结果。公开报道当时无法确认其是否已服刑完毕。<a class="ref" href="#source-12">[12]</a><a class="ref" href="#source-13">[13]</a></li>
+</ul>
+<p><strong>处理结果：</strong> 此案与其他遗失事件的根本区别是，法院实际认定了个人刑事责任。它是安大略省级政府事件，并非联邦众议院案件。不能把 Livingston 的定罪扩大为对其他政治人物的刑事认定；Miller 已被判无罪。</p>
+<h2 id="section-4">四、2015—2017年：加拿大参议员开支审计的加密 U 盘遗失</h2>
+<p>2013年加拿大参议院委托审计长对参议员开支进行全面审计，报告于2015年6月正式提交。正式发布前，部分审计内容在媒体出现，参议院随后调查潜在的保密义务与议会特权问题。<a class="ref" href="#source-14">[14]</a></p>
+<p>2016年5月17日，审计长 Michael Ferguson 在参议院规则、程序及议会权利常务委员会作证，披露一只曾用于参议员开支审计的加密 U 盘下落不明。设备发给了参与审计工作的审计长办公室员工。</p>
+<p>2017年委员会报告附录中，审计长办公室明确回答：经手员工无法确认 U 盘遗失时是否仍存有审计资料；可能有，也可能没有。U 盘经过加密，办公室认为外部人无法读取其中数据。该设备截至该报告仍未找到。另有媒体报道的120只遗失 U 盘不属于本次参议员开支审计，不能将两组数字混为一谈。<a class="ref" href="#source-15">[15]</a></p>
+<p><strong>处理结果：</strong> 参议院进行了正式质询并记录设备遗失与保密问题。就遗失 U 盘而言，没有证据证明其确实导致参议员资料泄露。报告附件所载的外部调查没有发现审计长办公室员工故意向媒体泄露审计信息的证据；这不等于参议院没有就提前披露本身提出其他批评。本文未找到因这只遗失设备而产生的个人刑事定罪记录。</p>
+<p>这一案例也说明：加密是降低设备遗失风险的关键，但不能替代资产登记、交接记录、数据分类及保留制度。</p>
+<h2 id="section-5">五、2023—2026年：ArriveCAN 相关邮件丢失与 Slack 记录删除</h2>
+<p>加拿大边境服务局（CBSA）前首席信息官 Minh Doan 曾任联邦政府首席技术官。2024年《环球邮报》报道，有内部投诉称其处理电子邮件及其他文件的方式导致重要记录丢失，可能与政府同 GC Strategies 的业务往来相关。这引发国会委员会质询及信息专员调查。</p>
+<p>Doan 在2024年6月5日的国会听证会上说明，原笔记本电池出现问题，更换电脑时 Outlook 的 PST 存档文件损坏，部分邮件丢失；他随后向技术人员报告并寻求恢复。他否认故意销毁记录。<a class="ref" href="#source-16">[16]</a></p>
+<p>事件经过：</p>
+<ul>
+<li>2023年2月：相关存档文件损坏事件被报告，之后出现有关记录保存的争议。</li>
+<li>2023年12月：CBSA 员工提出内部投诉。</li>
+<li>2024年1月：媒体公开报道相关指控。</li>
+<li>2024年2月：加拿大信息专员 Caroline Maynard 启动系统性调查。</li>
+<li>2024年6月及10月：国会委员会质询并讨论电子邮件保存、备份及恢复问题。<a class="ref" href="#source-16">[16]</a><a class="ref" href="#source-17">[17]</a></li>
+<li>2026年5月28日：信息专员公布最终调查报告 2026 OIC 46。</li>
+<li>2026年6月16日：信息专员向国会提交年度报告及 ArriveCAN 专项调查结果。<a class="ref" href="#source-18">[18]</a><a class="ref" href="#source-19">[19]</a></li>
+</ul>
+<p><strong>邮件丢失的最终结论：</strong> 调查确认 PST 文件在数据迁移期间损坏，相关人员曾作出合理恢复尝试，部分文件得以恢复，原始 PST 文件未完整恢复。部分数据可能永久遗失，但该存档原本是便利副本，证据提示相关信息可能存在于其他位置。调查没有发现足以证实触犯联邦《信息公开法》第67.1(1)条的证据，因此未移交总检察长作刑事处理。相关信息公开申请本身并非索取 ArriveCAN 记录，但遗失资料可能涉及该项目。<a class="ref" href="#source-19">[19]</a></p>
+<p><strong>另一个独立发现：</strong> ArriveCAN 团队的 Slack 协作工作区在2023年5月被永久删除，没有保留备份或归档，也没有事先确认其中是否包含尚待公开的记录。信息专员认定，CBSA 在六项 ArriveCAN 信息公开申请中没有进行充分、合理的搜索；同时发现部分人员使用非政府邮箱、记录管理分散及第三方协作平台治理不足等问题。CBSA 接受全部整改建议。<a class="ref" href="#source-18">[18]</a><a class="ref" href="#source-19">[19]</a></p>
+<p>未证实故意销毁不等同于信息治理合格；反过来，确认了制度缺陷也不能推定特定官员犯罪。</p>
+<p>延伸阅读：<a href="arrivecan-procurement.html">加拿大 ArriveCAN 事件：两人外包公司与5,950万加元的政府软件项目</a>。</p>
+<h2 id="section-6">六、五宗案件的最终处理对照</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="案件对照表"><table><thead><tr><th scope="col">资料处理事件</th><th scope="col">机构层级</th><th scope="col">主要性质</th><th scope="col">经核实的处理结果</th></tr></thead><tbody><tr><td>2010 预算报告泄露</td><td>联邦众议院</td><td>未授权披露</td><td>助理解雇、道歉及国会质询</td></tr><tr><td>2012 学生贷款硬盘遗失</td><td>联邦部门</td><td>隐私与设备安全</td><td>确认违反隐私法；1,750万加元及实际损失和解</td></tr><tr><td>2013 发电厂电脑记录销毁</td><td>安省政府</td><td>刑事数据破坏</td><td>Livingston 两项罪名成立并判刑；Miller 无罪</td></tr><tr><td>2015—2016 参议院审计 U 盘事件</td><td>联邦参议院及审计长办公室</td><td>加密设备遗失</td><td>委员会调查，未找到设备，内容无法确认</td></tr><tr><td>2023 ArriveCAN 邮件与 Slack 记录</td><td>联邦部门</td><td>文件损坏及记录治理</td><td>故意销毁指控未获证实；六项检索不足，机构承诺整改</td></tr></tbody></table></div>
+<p><strong>这些处理路径分别体现了不同的问责机制：</strong> 雇佣处分和议会特权程序、隐私监管、民事和解、刑事诉讼，以及信息公开合规整改。某一种机制的结果不能替代其他程序，也不能超出其调查范围作结论。</p>
+<h2 id="section-7">七、软件架构与公共信息管理的经验</h2>
+<p>这些事件涉及不同政府层级与不同技术年代，但共同说明，公共记录必须具有完整的生命周期管理，而不能依赖个人设备或员工记忆。</p>
+<ul>
+<li><strong>数据分类与加密：</strong> 敏感资料应按照级别保护，移动设备全盘加密，并建立可审计的设备登记制度。</li>
+<li><strong>权威记录库与可恢复性：</strong> 重要邮件、项目决策、合同和交付记录应存入受管理的服务器、正式记录库及独立备份，定期进行恢复演练。</li>
+<li><strong>保留与销毁制度：</strong> 确立有明确责任人的保留期限；遇到诉讼、审计、议会调查或信息公开申请时，依法启动保全措施，暂停相关记录的常规删除。</li>
+<li><strong>最小权限与独立日志：</strong> 对高权限账户实施职责分离、多因素认证和审批。重要删除、导出或迁移操作应保留防篡改日志。</li>
+<li><strong>协作平台治理：</strong> Slack、Teams 等系统中的具有业务或证据价值的记录应归档，并纳入合规搜索。关停工作区前须确认保留和公开义务。</li>
+<li><strong>人员离职与设备更换：</strong> 按正式流程办理数据迁移、访问权限回收及必要记录交接，避免因为账户关闭而丢失公共记录。</li>
+<li><strong>事件应急响应与透明问责：</strong> 及时发现、控制、记录事件，适当通知监管机构及受影响者，开展独立调查，并跟踪整改进度。</li>
+</ul>
+<p>技术系统应当让责任清晰、记录可追溯。公共机构需要防止资料泄露，同时也要防止应当保存的资料消失；保密与透明并非彼此排斥，而应在依法授权的范围内共同实现。</p>
+<h2 id="section-8">八、参考资料</h2>
+<ul>
+<li id="source-1">[1] <a href="https://www.ourcommons.ca/Content/Committee/403/PROC/Evidence/EV4890507/PROCEV39-E.PDF">众议院 PROC 委员会2010年12月14日听证记录（PDF）</a></li>
+<li id="source-2">[2] <a href="https://www.ourcommons.ca/Content/Committee/403/PROC/Evidence/EV4961877/PROCEV44-E.PDF">众议院 PROC 委员会2011年2月15日听证记录（PDF）</a></li>
+<li id="source-3">[3] <a href="https://globalnews.ca/news/103201/block-staffers-document-leak-breached-privilege/">Global News：议员助理泄露文件及议长裁定</a></li>
+<li id="source-4">[4] <a href="https://publications.gc.ca/collections/collection_2013/cal-ocl/Lo1-2013-eng.pdf">加拿大游说专员2012—2013年年度报告（PDF）</a></li>
+<li id="source-5">[5] <a href="https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-federal-institutions/2013-14/pa_20140324/">隐私专员：ESDC 硬盘遗失专项调查（2014年3月25日）</a></li>
+<li id="source-6">[6] <a href="https://www.canada.ca/en/news/archive/2014/03/investigation-into-hard-drive-loss-highlights-important-lessons-all-organizations-follow.html">加拿大政府：学生贷款资料硬盘遗失调查摘要</a></li>
+<li id="source-7">[7] <a href="https://www.canada.ca/en/employment-social-development/programs/canada-student-loans-grants/privacy-breach-notice.html">加拿大政府：学生贷款隐私事件集体诉讼和解公告</a></li>
+<li id="source-8">[8] <a href="https://www.studentloansclassaction.com/">学生贷款集体诉讼：法院批准和解与索赔期限</a></li>
+<li id="source-9">[9] <a href="https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-federal-institutions/2013-14/pa_201314_01/">隐私专员：ESDC 残障福利上诉人资料 U 盘遗失调查</a></li>
+<li id="source-10">[10] <a href="https://www.auditor.on.ca/en/content/annualreports/arreports/en22/AR_ElectricitySectorOEB_en22.pdf#page=52">安省审计长：2022年电力行业审计及发电厂成本回顾（PDF）</a></li>
+<li id="source-11">[11] <a href="https://www.dpp.gc.ca/eng/nws-nvs/2018/19_01_18.html">加拿大检控署：David Livingston 两项罪名成立、Laura Miller 无罪</a></li>
+<li id="source-12">[12] <a href="https://globalnews.ca/news/4137061/david-livingston-gas-plant-sentencing/">Canadian Press / Global News：Livingston 量刑（2018年4月）</a></li>
+<li id="source-13">[13] <a href="https://globalnews.ca/news/4848202/david-livingston-appeal-dropped-gas-plants/">Canadian Press / Global News：Livingston 放弃上诉（2019年1月）</a></li>
+<li id="source-14">[14] <a href="https://sencanada.ca/en/content/sen/chamber/412/journals/149jr_2015-06-09-e">加拿大参议院：2015年6月9日议会记录</a></li>
+<li id="source-15">[15] <a href="https://sencanada.ca/content/sen/committee/421/RPRD/reports/6thReportAGAsAmendedJune20_e.pdf">加拿大参议院：开支审计泄密调查委员会报告及审计长回复（PDF）</a></li>
+<li id="source-16">[16] <a href="https://www.ourcommons.ca/Content/Committee/441/OGGO/Evidence/EV13170340/OGGOEV127-E.PDF">加拿大众议院 OGGO：2024年6月5日听证记录（PDF）</a></li>
+<li id="source-17">[17] <a href="https://publications.gc.ca/collections/collection_2024/parl/xc70-1/XC70-1-2-441-149-eng.pdf">加拿大众议院 OGGO：2024年10月29日听证记录（PDF）</a></li>
+<li id="source-18">[18] <a href="https://www.oic-ci.gc.ca/en/decisions/final-reports/canada-border-services-agency-re-2026-oic-46">加拿大信息专员：2026 OIC 46 最终调查报告</a></li>
+<li id="source-19">[19] <a href="https://www.oic-ci.gc.ca/en/resources/reports-publications/2025-2026-annual-report">加拿大信息专员：2025—2026年度报告及 ArriveCAN 专项调查</a></li>
+</ul>
+<p>资料更新至2026年12月27日。本文是公开记录和信息管理案例整理，不是对所有加拿大政府事件的穷尽清单，也不是法律意见。</p></div></article><aside class="toc"><div class="toc-title">文章目录</div><nav aria-label="文章目录"><a href="#section-1">一、2010—2013年：联邦议员助理泄露预算报告</a><a href="#section-2">二、2012—2019年：58.3万名学生贷款申请人资料硬盘遗失</a><a href="#section-3">三、2013—2019年：安省发电厂取消案与政府电脑记录销毁</a><a href="#section-4">四、2015—2017年：加拿大参议员开支审计的加密 U 盘遗失</a><a href="#section-5">五、2023—2026年：ArriveCAN 相关邮件丢失与 Slack 记录删除</a><a href="#section-6">六、五宗案件的最终处理对照</a><a href="#section-7">七、软件架构与公共信息管理的经验</a><a href="#section-8">八、参考资料</a></nav></aside></main><footer class="site-footer">© 2026 TheWu99 · 本文资料更新至2026年12月27日。</footer></body></html>
