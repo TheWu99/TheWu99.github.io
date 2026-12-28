@@ -1,47 +1,7 @@
-# Zichao Wu - Senior Engineering Portfolio
+# TheWu99｜公开知识网站
 
-GitHub Pages portfolio and evidence-based professional resume for senior software engineering, software architecture, telecom platform modernization, database modernization, payment systems, lawful-intercept interfaces, and AI voice infrastructure roles.
+[TheWu99.com](https://thewu99.com/) — 公开博客、Math for AI、道德经、历史地理。
 
-Live site: <https://thewu99.github.io/>
+## Publishing
 
-## Professional Focus
-
-This resume now focuses on the full 25-year body of work, not only recent REST or AI work:
-
-- Carrier-grade C/C++ telecom backend platforms
-- Admin, billing, CDR, voicemail/UM, call routing, card/voucher, MMSC, SMS/MMS, job billing, and reporting systems
-- PostgreSQL, Oracle OCI, MySQL, ODBC, and UCDA database modernization
-- Payment processing services and multi-gateway transaction routing
-- ETSI lawful-intercept X1/X2/X3 components and simulator integration
-- REST modernization for legacy socket/IDL services
-- AI voice/IVR systems with RTP, Twilio, OpenAI Realtime-compatible protocols, local/GPU LLM runtime, and telecom backend tools
-
-## Resume Artifacts
-
-- `index.html` - live portfolio homepage
-- `professional-resume.html` - detailed evidence-based resume page, 25-year career narrative, achievement bullets, project descriptions, role-specific versions, LinkedIn headline/about, and claims that need confirmation
-
-## Evidence Basis
-
-The resume is grounded in reviewed local repositories and documentation, including:
-
-- `AdminServer`
-- `BillServer`
-- `CDRServer`
-- `UMServer`
-- `CRServer`
-- `CardControl`
-- `JobBillServer`
-- `JobReportServer`
-- `MMSC`
-- `Common`
-- `AutoPay`
-- `AISClient`
-- `PromoServer`
-- `serviceapp`
-- `Li-X1X2X3`
-- `li-simulator-x1x2x3`
-- `telecom_ivr`
-- `miffy`
-
-Claims with missing proof are marked as needing confirmation, especially exact production impact numbers, official dates, employer names, team sizes, and whether specific cloud/AI/payment/lawful-intercept work was production, pilot, or prototype.
+Add a static HTML article under `blogs/` with an `<article>`, `<h1>`, description meta tag and optional `<time datetime="YYYY-MM-DD">`. A push to main runs the Pages workflow, which generates the public homepage article list, blog cards, canonical metadata, sitemap, llms.txt and RSS. Drafts and noindex articles are excluded. Private materials must not be committed here. Run `python3 -m unittest discover -s scripts -p "test_*.py"` for a local test. The workflow sends changed public URLs to IndexNow after deployment.

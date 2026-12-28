@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>TheWu99 Blog</title>
+    <link>https://thewu99.com/blogs/</link>
+    <description>Public articles from TheWu99: technology, governance, history and philosophy.</description>
+    <item>
+      <title>加拿大政府信息管理事件纪实：从机密文件泄露到硬盘遗失（2010—2026）</title>
+      <link>https://thewu99.com/blogs/canada-government-records-incidents.html</link>
+      <guid>https://thewu99.com/blogs/canada-government-records-incidents.html</guid>
+      <description>按时间记录加拿大五宗公共记录管理事件：预算报告泄露、学生贷款硬盘遗失、安省发电厂案、参议院审计U盘遗失及ArriveCAN邮件与Slack记录调查。</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>加拿大 ArriveCAN 事件：两人外包公司与5,950万加元的政府软件项目</title>
+      <link>https://thewu99.com/blogs/arrivecan-procurement.html</link>
+      <guid>https://thewu99.com/blogs/arrivecan-procurement.html</guid>
+      <description>根据加拿大联邦审计长、国会及隐私专员资料，梳理 ArriveCAN 项目成本、GC Strategies 分包模式与公共 IT 项目治理问题。</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>家的心理锚点：当“回家”不再是一个确定的地方</title>
+      <link>https://thewu99.com/blogs/home-psychological-anchor.html</link>
+      <guid>https://thewu99.com/blogs/home-psychological-anchor.html</guid>
+      <description>关于故乡、父母与归属感：当童年的家逐渐远去，我们如何理解心中那个可以回去的坐标。</description>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>大道废，有仁义：从《道德经》第十八章看全球秩序、社会制度与文明形态的重构</title>
+      <link>https://thewu99.com/blogs/dao-global-order.html</link>
+      <guid>https://thewu99.com/blogs/dao-global-order.html</guid>
+      <description>从《道德经》第十八章分析全球政治秩序、社会制度与文明形态的重构。</description>
+      <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>
