@@ -27,8 +27,12 @@ jobs:
       - name: Build public website and search indexes
         run: |
           mkdir _site
-          git archive HEAD | tar -x -C _site
-          rm -rf _site/.github _site/.history _site/.vs _site/.vscode _site/scripts
+          # Only the explicitly approved public knowledge collections are deployed.
+          git archive HEAD -- .nojekyll CNAME robots.txt index.html blogs en tao-te-ching history-geography \
+            mathforai.html gradient_descent_3d.html backpropagation.html ai_model_training_process.html \
+            derivatives.html gradient_descent.html taylor_visualizer.html neural_networks_intro.html regression_optimization.html \
+            | tar -x -C _site
+          find _site/blogs -type d \( -iname drafts -o -iname draft -o -iname private -o -iname templates -o -name ".*" \) -prune -exec rm -rf {} +
           python3 scripts/build_site.py _site
           python3 -m unittest discover -s scripts -p 'test_*.py'
       - name: Upload Pages artifact

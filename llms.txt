@@ -7,7 +7,9 @@ This is a curated index. Follow article URLs and their cited primary sources for
 ## Blog articles
 
 - [加拿大政府信息管理事件纪实：从机密文件泄露到硬盘遗失（2010—2026）](https://thewu99.com/blogs/canada-government-records-incidents.html): 2026-12-27. 按时间记录加拿大五宗公共记录管理事件：预算报告泄露、学生贷款硬盘遗失、安省发电厂案、参议院审计U盘遗失及ArriveCAN邮件与Slack记录调查。 (zh-CN)
+- [Canadian government records management: five incidents from 2010 to 2026](https://thewu99.com/blogs/canada-government-records-incidents-en.html): 2026-12-27. English summary of five Canadian public-records incidents involving unauthorized disclosure, lost devices, destroyed computer data, email corruption and missing collaboration records. (en)
 - [加拿大 ArriveCAN 事件：两人外包公司与5,950万加元的政府软件项目](https://thewu99.com/blogs/arrivecan-procurement.html): 2026-12-27. 根据加拿大联邦审计长、国会及隐私专员资料，梳理 ArriveCAN 项目成本、GC Strategies 分包模式与公共 IT 项目治理问题。 (zh-CN)
+- [ArriveCAN: a two-person staffing firm and a CAD 59.5 million government IT project](https://thewu99.com/blogs/arrivecan-procurement-en.html): 2026-12-27. English summary of the ArriveCAN procurement controversy, the Auditor General’s cost estimates, subcontracting, oversight findings and software-governance lessons. (en)
 - [家的心理锚点：当“回家”不再是一个确定的地方](https://thewu99.com/blogs/home-psychological-anchor.html): 2026-09-29. 关于故乡、父母与归属感：当童年的家逐渐远去，我们如何理解心中那个可以回去的坐标。 (zh-CN)
 - [大道废，有仁义：从《道德经》第十八章看全球秩序、社会制度与文明形态的重构](https://thewu99.com/blogs/dao-global-order.html): 2026-08-12. 从《道德经》第十八章分析全球政治秩序、社会制度与文明形态的重构。 (zh-CN)
 
