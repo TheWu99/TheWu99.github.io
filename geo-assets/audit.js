@@ -1,5 +1,5 @@
 const $=id=>document.getElementById(id);
-const API="https://api.thewu99.com".replace("\u200b","");
+const API="https://api.thewu99.com";
 let report;
 async function health(){try{const r=await fetch(API+"/health",{signal:AbortSignal.timeout(7000)});const j=await r.json();if(!r.ok||j.service!=="thewu99-geo")throw Error();$("status").textContent="Audit service online. Enter a public domain.";}catch{$("status").textContent="Public audit API is not yet available. You can explore the methodology and blog while the service is being prepared.";}}
 health();
