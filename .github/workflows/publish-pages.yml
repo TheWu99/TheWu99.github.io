@@ -28,7 +28,7 @@ jobs:
         run: |
           mkdir _site
           # Only the explicitly approved public knowledge collections are deployed.
-          git archive HEAD -- .nojekyll CNAME robots.txt index.html blogs en tao-te-ching history-geography \
+          git archive HEAD -- .nojekyll CNAME robots.txt index.html blogs en tao-te-ching history-geography knowledge audit methodology about contact geo-assets \
             mathforai.html gradient_descent_3d.html backpropagation.html ai_model_training_process.html \
             derivatives.html gradient_descent.html taylor_visualizer.html neural_networks_intro.html regression_optimization.html \
             | tar -x -C _site

@@ -13,7 +13,7 @@ from urllib.parse import quote
 
 BASE = "https://thewu99.com"
 PUBLIC = (
-    "index.html", "blogs/index.html", "en/index_en.html",
+    "index.html", "blogs/index.html", "en/index_en.html", "knowledge/index.html", "audit/index.html", "methodology/index.html", "about/index.html",
     "tao-te-ching/index.html", "history-geography/index.html", "mathforai.html",
     "gradient_descent_3d.html", "backpropagation.html", "ai_model_training_process.html",
     "derivatives.html", "gradient_descent.html", "taylor_visualizer.html",
@@ -161,7 +161,7 @@ def main(site):
 
     index = [
         "# TheWu99", "",
-        "> TheWu99 is a public Chinese-language knowledge and writing site about technology, Canadian public governance, mathematics for AI, history, geography, and philosophy.", "",
+        "> TheWu99 GEO is an independent AI search engineering site offering a technical website readiness audit and a separate public knowledge collection.", "",
         "This is a curated index. Follow article URLs and their cited primary sources for factual claims.", "",
         "## Blog articles", "",
     ]
@@ -174,7 +174,9 @@ def main(site):
         f"- [Math for AI (English)]({BASE}/en/index_en.html): English landing page.",
         f"- [道德经]({BASE}/tao-te-ching/): Tao Te Ching commentary.",
         f"- [历史地理]({BASE}/history-geography/): Chinese history through geography.",
-        f"- [Homepage]({BASE}/): Public knowledge portal.", ""]
+        f"- [GEO homepage]({BASE}/): Free technical AI search audit entry point.",
+        f"- [Audit methodology]({BASE}/methodology/): Technical readiness scoring and limitations.",
+        f"- [Knowledge portal]({BASE}/knowledge/): Public knowledge collections.", ""]
     write(site / "llms.txt", "\n".join(index))
 
     rss = ET.Element("rss", {"version": "2.0"})
@@ -213,7 +215,7 @@ def main(site):
     if 'href="/feed.xml"' not in source.split("</head>",1)[-1]:
         source = source.replace('<div class="nav-links">','<div class="nav-links"><a href="/feed.xml">RSS</a>',1)
     write(blog, source)
-    home = site / "index.html"
+    home = site / "knowledge/index.html"
     if home.is_file():
         home_source = home.read_text(encoding="utf-8")
         latest = []
